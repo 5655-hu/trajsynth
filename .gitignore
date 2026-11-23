@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+corpus/
+_test*
+_corpus_test/
+_features.csv
+_test.gpx
